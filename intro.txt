@@ -1,0 +1,22 @@
+Name: Ruqayyah Ali
+Project Title: AudioFX
+Github/edX username: ruki99
+City and country: Chaguanas, Trinidad and Tobago
+Date of recording: 12/31/25
+
+
+running program:
+./AudioFX ../wav/slip-the-e-to-g-ffmpeg.wav .wav
+./AudioFX ../wav/clean-country-lick-bend.wav .wav
+./AudioFX ../wav/clean_strumming.wav .wav
+./AudioFX ../wav/input.wav .wav
+
+EFFECT         COMMAND                                   RANGE
+
+Bitcrusher     bitcrusher <bit depth> <rate>             [1,16], [1,10]
+
+Distortion     distortion <gain>                         [50,100]
+
+Overdrive      overdrive <gain>                          [10,50]
+
+Tremolo        tremolo <depth> <modulation frequency>    [0,1], [0.5,20]
